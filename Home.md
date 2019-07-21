@@ -1,6 +1,8 @@
-Welcome to the midTbot_esp32 wiki!
+### MidTBot ESP32 Wiki
 
-coming soon...
+[3D Printed Part Instructions](https://github.com/bdring/midTbot_esp32/wiki/3D-Printed-Parts)
 
- - Assembly instructions
- - How to compile the firmware
+[Assembly Instructions](https://github.com/bdring/midTbot_esp32/wiki/Assembly-Instructions)
+
+How to Compile the Firmware
+
