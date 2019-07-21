@@ -4,7 +4,7 @@
 
 [Assembly Instructions](https://github.com/bdring/midTbot_esp32/wiki/Assembly-Instructions)
 
-How to Compile the Firmware
+[How to Compile the Firmware](https://github.com/bdring/midTbot_esp32/wiki/Compiling-Firmware-for-the-MidTBot)
 
 [Photos](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/Photos.md)
 
