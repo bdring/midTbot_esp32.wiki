@@ -1,5 +1,7 @@
 ## Assembly Instructions (TODO needs images)
 
+[Click here for interactive 3D model to help visualize the assembly](https://workbench.grabcad.com/workbench/projects/gcj3zJAQexD3ve_8KkwymatyKXhCWnRs8TB5U1ojGxl3s4#/space/gcP-lh4vchvUQ6FbfQFYGKVWLmIdnV8aq2IyxzoECw8woR/link/1918044)
+
 ##### Print all 3D parts
 
 Follow instructions on Wiki for printing parts.
