@@ -6,3 +6,5 @@
 
 How to Compile the Firmware
 
+[Photos](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/Photos.md)
+
