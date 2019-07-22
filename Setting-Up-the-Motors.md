@@ -10,6 +10,8 @@ Set $rst=$ to reset all of the default Grbl settings. This will make sure any pr
 
 #### Testing Motor Direction
 
+![](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/20190722_144810.jpg)
+
 Plug the motors into the controller as shown in this image (You might get lucky and it will work). Power on the controller and connect to it via USB/Serial port (115200, N,8,1). Check the status by sending the ? character. Make sure your serial terminal sends appends carriage return. It should report that there is an alarm. This is because you have not homed yet.
 
 Send $X to clear the alarm. You then need to send some small test moves to check the direction. Send G91 to put it in ([incremental  distance mode](http://linuxcnc.org/docs/html/gcode/g-code.html#gcode:g90-g91)). Next send G0X2 to move the X axis 2mm to the right. Send G0Y2 to move the Y axis 2mm back. If either of these go the wrong direction you have to rotate one or more of the motor connectors 180 degrees.
