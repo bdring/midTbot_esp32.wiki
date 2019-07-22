@@ -6,5 +6,7 @@
 
 [How to Compile the Firmware](https://github.com/bdring/midTbot_esp32/wiki/Compiling-Firmware-for-the-MidTBot)
 
+[Setting up the motors](https://github.com/bdring/midTbot_esp32/wiki/Setting-Up-the-Motors)
+
 [Photos](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/Photos.md)
 
