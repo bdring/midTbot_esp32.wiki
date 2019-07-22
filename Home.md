@@ -8,5 +8,7 @@
 
 [Setting up the motors](https://github.com/bdring/midTbot_esp32/wiki/Setting-Up-the-Motors)
 
+[Using CAM Programs to Generate Pen GCode](https://github.com/bdring/midTbot_esp32/wiki/Using-CAM-Programs)
+
 [Photos](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/Photos.md)
 
