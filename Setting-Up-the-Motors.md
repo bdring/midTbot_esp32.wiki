@@ -22,6 +22,10 @@ Rotate a connector and retry the direction moves. There are 4 possible orientati
 
 Send $H to home the machine. It should home the X axis first, then the Y. Each axis should move towards the limit switch mounted on the PCB.
 
+#### Setting Motor Current.
+
+The motor drivers have a potentiometer to adjust motor current. You want the motor to run just a little warm. If they get too hot, adjust the pot to lower the current. Search for documentation on your driver for more specific details.
+
 ------
 
 ### Pen Servo Setup
