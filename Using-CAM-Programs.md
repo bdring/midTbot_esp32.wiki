@@ -8,6 +8,10 @@ You can use basic CAM programs to generate gcode for pen plotters. Here are some
 
 The range of the Z is Z0 to Z5. These are not precise measurements, they just represent the range of the servo. If you send something outside this range, the servo will only move in the 0 to 5 range. The firmware is still tracking the motion outside the range, so if you tell it to go from 0 to 10. The servo will move for the 0-5 portion and the machine will appear to be paused for the 5-10 portion. It is just finishing that move. Therefore, keep that in mind when the pen is above or below that range.
 
+#### Setting the X,Y 0,0 location
+
+The CAM programs, typically the 0,0 for the X & Y axes is located in the lower left corner. First jog to this point. Try not to over travel. If you do, you should re-home and try again. After jogging to this point, zero the X and Y axes via the WebUI jog panel. You can also send G10L20P0X0Y0 via the serial console.  
+
 #### Using Milling Machine Toolpaths
 
 You should be using contour or profile type toolpaths. You want to have the "bit" on the path and not offset .
