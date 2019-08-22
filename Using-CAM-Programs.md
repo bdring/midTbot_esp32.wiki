@@ -35,3 +35,8 @@ This is the height the pen goes to when moving above the paper.  You should use 
 #### Pen as Tool or Bit
 
 If you can add a tool to the CAM program, that can help speed up the process. Since all cuts are on the line the diameter of the tool does not matter. If the CAM program generates previews, using an accurate pen tip diameter can make that preview look better.
+
+#### Samples
+
+There are some sample gcode and CAM files In this [folder](https://github.com/bdring/midTbot_esp32/tree/master/Docs/samples).
+ - (.c2d) Files are [Carbide Create](https://carbide3d.com/carbidecreate/)
