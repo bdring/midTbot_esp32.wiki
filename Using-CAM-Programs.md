@@ -10,7 +10,7 @@ The range of the Z is Z0 to Z5. These are not precise measurements, they just re
 
 #### Setting the X,Y 0,0 location
 
-The CAM programs, typically the 0,0 for the X & Y axes is located in the lower left corner. First jog to this point. Try not to over travel. If you do, you should re-home and try again. After jogging to this point, zero the X and Y axes via the WebUI jog panel. You can also send G10L20P0X0Y0 via the serial console.  
+In CAM programs, typically the 0,0 for the X & Y axes is located in the lower left corner. First jog to this point. Try not to over travel. If you do, you should re-home and try again. After jogging to this point, zero the X and Y axes via the WebUI jog panel. You can also send G10L20P0X0Y0 via the serial console.  
 
 #### Using Milling Machine Toolpaths
 
