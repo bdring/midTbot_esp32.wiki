@@ -26,6 +26,10 @@ Send $H to home the machine. It should home the X axis first, then the Y. Each a
 
 The motor drivers have a potentiometer to adjust motor current. You want the motor to run just a little warm. If they get too hot, adjust the pot to lower the current. Search for documentation on your driver for more specific details.
 
+#### Setting the X,Y 0,0 point. 
+
+Homing does not set a 0,0 point. You need to tell it where that is. Typically you would want jog to the lower left point and the set the 0,0 there. After homing move the down in negative Y. Be sure you don't hit the limit of travel. If you do, re-home and try again. Once there, set the 0,0 by sending G10L20P0X0Y0 via the console. There are also zeroing buttons near the jog panel in the GUI. 
+
 ------
 
 ### Pen Servo Setup
