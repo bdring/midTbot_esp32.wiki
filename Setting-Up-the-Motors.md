@@ -24,7 +24,7 @@ Send $H to home the machine. It should home the X axis first, then the Y. Each a
 
 #### Setting Motor Current.
 
-The motor drivers have a potentiometer to adjust motor current. You want the motor to run just a little warm. If they get too hot, adjust the pot to lower the current. Search for documentation on your driver for more specific details.
+The motor drivers have a potentiometer to adjust motor current. You want the motor to run just a little warm. If they get too hot, adjust the pot to lower the current. Search for documentation on your driver for more specific details. Hot motors will probably soften and warp your 3D printed parts.
 
 #### Setting the X,Y 0,0 point. 
 
