@@ -50,7 +50,7 @@ With the machine at Z5, mount the servo horn in a position that holds up the pen
 
 Now test the servo, by sending G0Z0 and G0Z5 a few times. The pen mechanism should be operating properly. If you want to tweak the travel a bit, you can adjust the endpoints by changing the $102 (adjusts Z0) and $132 (adjusts Z5) values. The default for each is 100. That represents 100%. Sending $102=110 would add (towards Z5) about 10% to the Z0 position. Sending $102=90 would subtract (away from Z5) about 10%. The same concept applied to $132 and the Z5 position.
 
-Typically Z5 will be close to where you want because that is how you installed the horn. Z0 might be moving past the point at which the pen is fully down, so you might need to send a $102 value above 100. The valid ranges are 20 to 180. If you go outside that range, it will ignore the value and use 100. 
+Typically Z5 will be close to where you want because that is how you installed the horn. Z0 might be moving past the point at which the pen is fully down, so you might need to send a $102 value. The valid ranges are 20 to 180. If you go outside that range, it will ignore the value and use 100. 
 
  
 
