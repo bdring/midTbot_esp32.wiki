@@ -12,5 +12,7 @@
 
 [Using CAM Programs to Generate Pen GCode](https://github.com/bdring/midTbot_esp32/wiki/Using-CAM-Programs)
 
+[Fine tuning the pen lift](https://github.com/bdring/midTbot_esp32/wiki/Fine-tuning-the-pen)
+
 [Photos](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/Photos.md)
 
