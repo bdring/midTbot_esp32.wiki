@@ -52,6 +52,12 @@ Now test the servo, by sending G0Z0 and G0Z5 a few times. The pen mechanism shou
 
 Typically Z5 will be close to where you want because that is how you installed the horn. Z0 might be moving past the point at which the pen is fully down, so you might need to send a $102 value. The valid ranges are 20 to 180. If you go outside that range, it will ignore the value and use 100. 
 
+#### Setting a Z work offset.
+
+During homing the pen should move up. After homing it should move to the current work Z position. That will be 0 (pen down) if you do not offset the work coordinate system from the machine coordinate system.
+
+Send **G10L2P0Z-5** via a serial console or the console in in the WebUI. This will make the work Z 5 when the machine Z is 0. You only need to do this once, because the machine will store it in flash memory.  
+
  
 
 
