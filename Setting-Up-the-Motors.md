@@ -10,7 +10,7 @@ Set $rst=$ to reset all of the default Grbl settings. This will make sure any pr
 
 #### Testing Motor Direction
 
-![](https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/20190722_144810.jpg)
+<img src="https://github.com/bdring/midTbot_esp32/blob/master/Docs/images/20190722_144810.jpg" width="400">
 
 Plug the motors into the controller as shown in this image (You might get lucky and it will work). Power on the controller and connect to it via USB/Serial port (115200, N,8,1). Check the status by sending the ? character. Make sure your serial terminal sends appends carriage return. It should report that there is an alarm. This is because you have not homed yet.
 
